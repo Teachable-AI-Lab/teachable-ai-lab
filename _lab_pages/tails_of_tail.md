@@ -1,13 +1,12 @@
 ---
 layout: post
 title:  Tails of TAIL
-date:   2026-11-27
+date:   2024-08-14
 permalink: /tails-of-tail/
-author: Zekun (Anderson) Wang
 comments: false
 ---
 
-Some members of TAIL have four legs and a tail. Photos from November 26, 2026.
+Some members of TAIL have four legs and a tail.
 
 <div class="gallery">
   {%- assign files = site.static_files | sort: "path" -%}
@@ -23,6 +22,9 @@ Some members of TAIL have four legs and a tail. Photos from November 26, 2026.
 </div>
 
 <style>
+  .post-meta {
+    display: none;
+  }
   .gallery {
     display: flex;
     flex-wrap: wrap;
