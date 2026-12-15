@@ -13,11 +13,11 @@ venue_short: "NeurIPS 2026"
 venue_type: conference
 pages: ""
 doi: ""
-pdf_url: ""
+pdf_url: "https://openreview.net/pdf?id=wrirlNfjM9"
 arxiv_url: "https://arxiv.org/abs/2602.02417"
 video_url: ""
-poster_url: ""
-website_url: ""
+poster_url: "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148571.png"
+website_url: "https://neurips.cc/virtual/2026/poster/148571"
 award: ""
 topics:
   - Continual Learning
