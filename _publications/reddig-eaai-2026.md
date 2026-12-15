@@ -14,7 +14,7 @@ venue_short: "EAAI 2026"
 venue_type: symposium
 doi: 10.1609/aaai.v40i47.41515
 pdf_url: "/files/reddig-eaai-2026.pdf"
-arxiv_url: ""
+arxiv_url: "https://arxiv.org/abs/2602.13242"
 video_url: ""
 poster_url: ""
 website_url: ""

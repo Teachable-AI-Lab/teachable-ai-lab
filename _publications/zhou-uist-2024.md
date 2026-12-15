@@ -12,7 +12,7 @@ venue_short: "UIST Adjunct 2024"
 venue_type: conference
 doi: "10.1145/3672539.3686326"
 pdf_url: ""
-arxiv_url: ""
+arxiv_url: "https://arxiv.org/abs/2409.10826"
 video_url: ""
 poster_url: ""
 website_url: ""

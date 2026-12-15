@@ -14,7 +14,7 @@ venue_type: conference
 pages: "315-332"
 doi: ""
 pdf_url: "https://openreview.net/pdf?id=VPAUjiYc4m"
-arxiv_url: ""
+arxiv_url: "https://arxiv.org/abs/2510.23756"
 video_url: ""
 poster_url: ""
 website_url: "https://openreview.net/forum?id=VPAUjiYc4m"

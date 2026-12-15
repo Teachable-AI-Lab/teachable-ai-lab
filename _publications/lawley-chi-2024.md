@@ -13,7 +13,7 @@ venue_type: conference
 pages: "1-18"
 doi: "10.1145/3613904.3641915"
 pdf_url: "https://dl.acm.org/doi/pdf/10.1145/3613904.3641915"
-arxiv_url: ""
+arxiv_url: "https://arxiv.org/abs/2310.01627"
 video_url: "https://dl.acm.org/doi/10.1145/3613904.3641915#sec-supp"
 poster_url: ""
 website_url: ""

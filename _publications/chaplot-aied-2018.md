@@ -14,7 +14,7 @@ venue_short: "AIED 2018"
 venue_type: conference
 doi: ""
 pdf_url: "https://chrismaclellan.com/media/publications/chaplot-2018.pdf"
-arxiv_url: ""
+arxiv_url: "https://arxiv.org/abs/1806.08065"
 video_url: ""
 poster_url: ""
 website_url: ""
