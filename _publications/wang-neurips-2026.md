@@ -18,6 +18,7 @@ arxiv_url: "https://arxiv.org/abs/2602.02417"
 video_url: ""
 poster_url: "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148571.png"
 website_url: "https://neurips.cc/virtual/2026/poster/148571"
+blog_url: "https://ndrsn0208.github.io/blog/continual-learning-diffusion-models/"
 award: ""
 topics:
   - Continual Learning

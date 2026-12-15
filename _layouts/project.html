@@ -64,6 +64,9 @@ layout: default
             {%- if pub.website_url and pub.website_url != "" -%}
               <a class="pub-link" href="{{ pub.website_url }}">[Website]</a>
             {%- endif -%}
+            {%- if pub.blog_url and pub.blog_url != "" -%}
+              <a class="pub-link" href="{{ pub.blog_url }}">[Blog]</a>
+            {%- endif -%}
           </p>
         </div>
       {%- endfor -%}

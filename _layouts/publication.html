@@ -73,6 +73,9 @@ layout: default
       {%- if page.website_url and page.website_url != "" -%}
         <a class="pub-link" href="{{ page.website_url }}">[Website]</a>
       {%- endif -%}
+      {%- if page.blog_url and page.blog_url != "" -%}
+        <a class="pub-link" href="{{ page.blog_url }}">[Blog]</a>
+      {%- endif -%}
     </div>
 
     {%- if page.abstract and page.abstract != "" -%}
